@@ -1,6 +1,3 @@
-Welcome to the pickletime-backend wiki!
-
-
 ## 📑 API Endpoint Reference
 
 ### 🔐 Auth
