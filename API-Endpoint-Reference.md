@@ -30,6 +30,6 @@
 | `GET` | `/api/sessions/` | Get all sessions | — | List of sessions |
 | `GET` | `/api/sessions/:sessionid` | Get session by ID | — | Session object |
 | `DELETE` | `/api/sessions/:sessionid` | Delete session | — | — |
-| `PUT` | `/api/sessions/:sessionid` | Update session times | `startTime`, `endTime` | Updated session |
+| `PUT` | `/api/sessions/:sessionid` | Update session times | `creationDate`, `startTime`, `endTime`,`username?` | Updated session |
 
 
