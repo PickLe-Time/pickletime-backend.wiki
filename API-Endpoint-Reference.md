@@ -18,7 +18,7 @@
 | `POST` | `/api/users/:username/sessions` | Create session for user | `startTime`, `endTime` | Session object |
 | `POST` | `/api/users` | Register new user | `username`, `password` | `username`, `id` |
 | `PUT` | `/api/users/:id` | Update display name/password | `username`, `displayName`, `password` | `displayName` |
-| `PATCH` | `/api/users/:id` | Partially update user fields | `username?`, `displayName?`, `password?`, `role?` | Updated user |
+| `PATCH` | `/api/users/:id` | Partially update user fields | `username?`, `displayName?`, `password?`, `role?`, `settings` | Updated user |
 | `DELETE` | `/api/users/:username` | Delete user by username | — | — |
 | `GET` | `/api/users/:username/settings` | Get user settings | — | Settings object |
 | `PUT` | `/api/users/:username/settings` | Update user settings | `theme`, `color` | Updated settings |
